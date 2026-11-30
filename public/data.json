@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:01:01+09:00",
+  "generated_at": "2026-12-01T08:00:26+09:00",
   "source": "Opinet",
   "region": {
     "code": "0203",
@@ -27,8 +27,8 @@
       "longitude": 127.0589554,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
-      "trade_time": "232248",
+      "trade_date": "20261130",
+      "trade_time": "230324",
       "distance_km": 0.25,
       "rank": 1
     },
@@ -40,8 +40,8 @@
       "longitude": 127.0457539,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
-      "trade_time": "232818",
+      "trade_date": "20261130",
+      "trade_time": "232840",
       "distance_km": 1.62,
       "rank": 2
     },
@@ -66,8 +66,8 @@
       "longitude": 127.0575679,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261130",
-      "trade_time": "004822",
+      "trade_date": "20261201",
+      "trade_time": "005731",
       "distance_km": 2.97,
       "rank": 4
     },
@@ -79,10 +79,23 @@
       "longitude": 127.0794582,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
-      "trade_time": "212745",
+      "trade_date": "20261130",
+      "trade_time": "213121",
       "distance_km": 3.06,
       "rank": 5
+    },
+    {
+      "id": "A0004916",
+      "name": "KH에너지㈜직영 의정부IC주유소/장암충전소",
+      "address": "경기 의정부시 동일로 141",
+      "latitude": 37.70187,
+      "longitude": 127.0548367,
+      "brand_code": null,
+      "price": 1817,
+      "trade_date": "20261201",
+      "trade_time": "023324",
+      "distance_km": 3.62,
+      "rank": 6
     },
     {
       "id": "A0015562",
@@ -92,10 +105,10 @@
       "longitude": 127.0868381,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
-      "trade_time": "235131",
+      "trade_date": "20261130",
+      "trade_time": "233410",
       "distance_km": 3.82,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "A0033586",
@@ -105,10 +118,10 @@
       "longitude": 127.1020273,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
-      "trade_time": "220041",
+      "trade_date": "20261130",
+      "trade_time": "215047",
       "distance_km": 4.28,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "A0004278",
@@ -118,10 +131,10 @@
       "longitude": 127.0915591,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
+      "trade_date": "20261130",
       "trade_time": "232019",
       "distance_km": 4.43,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "A0033487",
@@ -131,10 +144,10 @@
       "longitude": 127.1125497,
       "brand_code": null,
       "price": 1817,
-      "trade_date": "20261129",
-      "trade_time": "225147",
+      "trade_date": "20261130",
+      "trade_time": "232750",
       "distance_km": 5.41,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "A0004997",
@@ -144,10 +157,10 @@
       "longitude": 127.0659557,
       "brand_code": null,
       "price": 1818,
-      "trade_date": "20261123",
-      "trade_time": "083631",
+      "trade_date": "20261130",
+      "trade_time": "102802",
       "distance_km": 0.68,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "A0004551",
@@ -157,10 +170,10 @@
       "longitude": 127.0631693,
       "brand_code": null,
       "price": 1818,
-      "trade_date": "20261129",
-      "trade_time": "224350",
+      "trade_date": "20261130",
+      "trade_time": "235639",
       "distance_km": 0.71,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "A0004799",
@@ -170,10 +183,10 @@
       "longitude": 127.0660061,
       "brand_code": null,
       "price": 1818,
-      "trade_date": "20261129",
-      "trade_time": "180822",
+      "trade_date": "20261130",
+      "trade_time": "180218",
       "distance_km": 0.73,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "A0004264",
@@ -183,10 +196,10 @@
       "longitude": 127.0753426,
       "brand_code": null,
       "price": 1818,
-      "trade_date": "20261130",
-      "trade_time": "000343",
+      "trade_date": "20261201",
+      "trade_time": "000337",
       "distance_km": 1.51,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "A0005045",
@@ -196,10 +209,10 @@
       "longitude": 127.0403558,
       "brand_code": null,
       "price": 1818,
-      "trade_date": "20261129",
-      "trade_time": "215357",
+      "trade_date": "20261130",
+      "trade_time": "215122",
       "distance_km": 1.58,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "A0000573",
@@ -209,23 +222,23 @@
       "longitude": 127.0352963,
       "brand_code": null,
       "price": 1818,
-      "trade_date": "20261129",
-      "trade_time": "180116",
+      "trade_date": "20261130",
+      "trade_time": "180133",
       "distance_km": 2.02,
-      "rank": 15
+      "rank": 16
     },
     {
-      "id": "A0004916",
-      "name": "KH에너지㈜직영 의정부IC주유소/장암충전소",
-      "address": "경기 의정부시 동일로 141",
-      "latitude": 37.70187,
-      "longitude": 127.0548367,
+      "id": "A0009931",
+      "name": "지에코주유소",
+      "address": "경기 의정부시 평화로 10",
+      "latitude": 37.6933064,
+      "longitude": 127.045141,
       "brand_code": null,
-      "price": 1818,
-      "trade_date": "20261126",
-      "trade_time": "130102",
-      "distance_km": 3.62,
-      "rank": 16
+      "price": 1819,
+      "trade_date": "20261201",
+      "trade_time": "005320",
+      "distance_km": 4.71,
+      "rank": 17
     },
     {
       "id": "A0004529",
@@ -235,10 +248,10 @@
       "longitude": 127.0629914,
       "brand_code": null,
       "price": 1822,
-      "trade_date": "20261129",
-      "trade_time": "180104",
+      "trade_date": "20261130",
+      "trade_time": "180641",
       "distance_km": 1.22,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "A0004693",
@@ -248,10 +261,10 @@
       "longitude": 127.0582941,
       "brand_code": null,
       "price": 1823,
-      "trade_date": "20261129",
-      "trade_time": "180016",
+      "trade_date": "20261130",
+      "trade_time": "180458",
       "distance_km": 0.24,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "A0004963",
@@ -261,10 +274,10 @@
       "longitude": 127.0481055,
       "brand_code": null,
       "price": 1828,
-      "trade_date": "20261129",
-      "trade_time": "230315",
+      "trade_date": "20261130",
+      "trade_time": "231034",
       "distance_km": 0.9,
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "A0000027",
@@ -277,7 +290,7 @@
       "trade_date": "20261129",
       "trade_time": "164046",
       "distance_km": 5.19,
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "A0004668",
@@ -287,10 +300,10 @@
       "longitude": 127.0552834,
       "brand_code": null,
       "price": 1841,
-      "trade_date": "20261129",
-      "trade_time": "234402",
+      "trade_date": "20261130",
+      "trade_time": "234431",
       "distance_km": 4.68,
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "A0009767",
@@ -300,10 +313,10 @@
       "longitude": 127.0470537,
       "brand_code": null,
       "price": 1845,
-      "trade_date": "20261129",
-      "trade_time": "223638",
+      "trade_date": "20261130",
+      "trade_time": "224230",
       "distance_km": 1.84,
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "A0005039",
@@ -313,10 +326,10 @@
       "longitude": 127.1047761,
       "brand_code": null,
       "price": 1845,
-      "trade_date": "20261129",
-      "trade_time": "235201",
+      "trade_date": "20261130",
+      "trade_time": "233642",
       "distance_km": 4.72,
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "A0004834",
@@ -327,9 +340,9 @@
       "brand_code": null,
       "price": 1846,
       "trade_date": "20261130",
-      "trade_time": "000047",
+      "trade_time": "235327",
       "distance_km": 4.24,
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "A0009381",
@@ -339,10 +352,10 @@
       "longitude": 127.1015917,
       "brand_code": null,
       "price": 1854,
-      "trade_date": "20261129",
-      "trade_time": "234439",
+      "trade_date": "20261130",
+      "trade_time": "234402",
       "distance_km": 3.93,
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "A0033183",
@@ -352,10 +365,10 @@
       "longitude": 127.1152162,
       "brand_code": null,
       "price": 1857,
-      "trade_date": "20261130",
-      "trade_time": "003258",
+      "trade_date": "20261201",
+      "trade_time": "004613",
       "distance_km": 5.02,
-      "rank": 26
+      "rank": 27
     },
     {
       "id": "A0004231",
@@ -365,10 +378,10 @@
       "longitude": 127.0360687,
       "brand_code": null,
       "price": 1858,
-      "trade_date": "20261129",
-      "trade_time": "213120",
+      "trade_date": "20261130",
+      "trade_time": "211944",
       "distance_km": 1.96,
-      "rank": 27
+      "rank": 28
     },
     {
       "id": "A0010102",
@@ -378,10 +391,10 @@
       "longitude": 127.0326236,
       "brand_code": null,
       "price": 1858,
-      "trade_date": "20261129",
-      "trade_time": "235720",
+      "trade_date": "20261130",
+      "trade_time": "234825",
       "distance_km": 2.99,
-      "rank": 28
+      "rank": 29
     },
     {
       "id": "A0033553",
@@ -391,10 +404,10 @@
       "longitude": 127.1182625,
       "brand_code": null,
       "price": 1860,
-      "trade_date": "20261129",
-      "trade_time": "232047",
+      "trade_date": "20261130",
+      "trade_time": "233718",
       "distance_km": 5.49,
-      "rank": 29
+      "rank": 30
     },
     {
       "id": "A0004969",
@@ -404,10 +417,10 @@
       "longitude": 127.0472966,
       "brand_code": null,
       "price": 1864,
-      "trade_date": "20261123",
-      "trade_time": "092518",
+      "trade_date": "20261130",
+      "trade_time": "090439",
       "distance_km": 3.5,
-      "rank": 30
+      "rank": 31
     },
     {
       "id": "A0004310",
@@ -417,10 +430,10 @@
       "longitude": 127.0850281,
       "brand_code": null,
       "price": 1868,
-      "trade_date": "20261129",
-      "trade_time": "225840",
+      "trade_date": "20261130",
+      "trade_time": "233101",
       "distance_km": 2.39,
-      "rank": 31
+      "rank": 32
     },
     {
       "id": "A0004920",
@@ -430,10 +443,10 @@
       "longitude": 127.0858691,
       "brand_code": null,
       "price": 1868,
-      "trade_date": "20261128",
-      "trade_time": "102335",
+      "trade_date": "20261201",
+      "trade_time": "071418",
       "distance_km": 2.5,
-      "rank": 32
+      "rank": 33
     },
     {
       "id": "A0004646",
@@ -443,10 +456,10 @@
       "longitude": 127.0258011,
       "brand_code": null,
       "price": 1875,
-      "trade_date": "20261129",
-      "trade_time": "204915",
+      "trade_date": "20261130",
+      "trade_time": "215426",
       "distance_km": 3.03,
-      "rank": 33
+      "rank": 34
     },
     {
       "id": "A0004243",
@@ -456,22 +469,9 @@
       "longitude": 127.0544575,
       "brand_code": null,
       "price": 1885,
-      "trade_date": "20261129",
-      "trade_time": "235842",
+      "trade_date": "20261130",
+      "trade_time": "233952",
       "distance_km": 3.97,
-      "rank": 34
-    },
-    {
-      "id": "A0009931",
-      "name": "지에코주유소",
-      "address": "경기 의정부시 평화로 10",
-      "latitude": 37.6933064,
-      "longitude": 127.045141,
-      "brand_code": null,
-      "price": 2000,
-      "trade_date": "20261129",
-      "trade_time": "154853",
-      "distance_km": 4.71,
       "rank": 35
     }
   ],
@@ -490,6 +490,6 @@
     "failure_count": 0,
     "failures": [],
     "partial": false,
-    "fetched_at": "2026-11-30T08:01:01+09:00"
+    "fetched_at": "2026-12-01T08:00:26+09:00"
   }
 }
