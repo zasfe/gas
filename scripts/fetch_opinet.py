@@ -116,7 +116,7 @@ def normalize_station(raw: dict[str, Any], detail: dict[str, Any], product_code:
         "address": str(detail.get("NEW_ADR") or detail.get("VAN_ADR") or ""),
         "latitude": round(lat, 7),
         "longitude": round(lon, 7),
-        "brand_code": detail.get("POLL_DIV_CD"),
+        "brand_code": str(detail.get("POLL_DIV_CO") or detail.get("POLL_DIV_CD") or "").strip() or None,
         "price": int(float(price_row["PRICE"])),
         "trade_date": str(price_row.get("TRADE_DT") or ""),
         "trade_time": str(price_row.get("TRADE_TM") or ""),

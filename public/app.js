@@ -7,6 +7,14 @@
     const hue = Math.round(120 - ratio * 120);
     return `hsl(${hue} 75% 42%)`;
   };
+  const brandLogos = Object.freeze({
+    SKE: {name: 'SK에너지', src: 'brand-logos/ske.jpg'},
+    GSC: {name: 'GS칼텍스', src: 'brand-logos/gsc.jpg'},
+    HDO: {name: 'HD현대오일뱅크', src: 'brand-logos/hdo.jpg'},
+    SOL: {name: 'S-OIL', src: 'brand-logos/sol.jpg'},
+    RTO: {name: '알뜰주유소', src: 'brand-logos/rto.jpg'},
+    RTX: {name: '알뜰(EX)', src: 'brand-logos/rtx.jpg'}
+  });
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
   fetch('data.json', {cache: 'no-store'}).then(response => {
@@ -22,9 +30,11 @@
     const markers = new Map();
     stations.forEach(station => {
       const markerColor = colorFor(station.price, min, max);
+      const brand = brandLogos[station.brand_code];
+      const brandHtml = brand ? `<img class="price-marker-brand" src="${brand.src}" alt="${escapeHtml(brand.name)}" title="${escapeHtml(brand.name)}">` : '';
       const priceIcon = L.divIcon({
         className: 'price-marker-icon',
-        html: `<span class="price-marker" style="--marker-color:${markerColor}">${escapeHtml(money(station.price))}</span>`,
+        html: `<span class="price-marker" style="--marker-color:${markerColor}">${brandHtml}<span>${escapeHtml(money(station.price))}</span></span>`,
         iconSize: [0, 0],
         iconAnchor: [0, 0],
         popupAnchor: [0, -29]
