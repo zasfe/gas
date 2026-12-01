@@ -21,7 +21,15 @@
     L.marker([data.anchor.latitude, data.anchor.longitude]).addTo(map).bindPopup(`<strong>${escapeHtml(data.anchor.name)}</strong><br>${escapeHtml(data.anchor.address)}`);
     const markers = new Map();
     stations.forEach(station => {
-      const marker = L.circleMarker([station.latitude, station.longitude], {radius: 9, color: colorFor(station.price, min, max), fillOpacity: .85}).addTo(map);
+      const markerColor = colorFor(station.price, min, max);
+      const priceIcon = L.divIcon({
+        className: 'price-marker-icon',
+        html: `<span class="price-marker" style="--marker-color:${markerColor}">${escapeHtml(money(station.price))}</span>`,
+        iconSize: [0, 0],
+        iconAnchor: [0, 0],
+        popupAnchor: [0, -29]
+      });
+      const marker = L.marker([station.latitude, station.longitude], {icon: priceIcon}).addTo(map);
       marker.bindPopup(`<strong>${escapeHtml(station.name)}</strong><br>${escapeHtml(station.address)}<br>${money(station.price)} · ${distance(station.distance_km)}<br>기준 ${escapeHtml(time(station.trade_date, station.trade_time))}`);
       markers.set(station.id, marker);
     });

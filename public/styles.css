@@ -10,4 +10,7 @@ h1, h2 { margin: 0; } header { margin-bottom: 18px; } header p:last-child { colo
 .panel-heading { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 12px; } #updated, footer { color: #64748b; font-size: .82rem; }
 .table-wrap { max-height: 520px; overflow: auto; } table { width: 100%; border-collapse: collapse; font-size: .9rem; } th, td { padding: 11px 8px; text-align: left; border-bottom: 1px solid #e8edf3; white-space: nowrap; } th { position: sticky; top: 0; background: white; color: #64748b; font-size: .78rem; }
 tbody tr { cursor: pointer; } tbody tr:hover { background: #eff6ff; } td.price { font-weight: 800; } footer { margin-top: 14px; }
-@media (max-width: 850px) { .shell { padding: 14px; } .dashboard { grid-template-columns: 1fr; } #map { min-height: 420px; } }
+.price-marker-icon { background: transparent; border: 0; }
+.price-marker { position: relative; display: inline-block; transform: translate(-50%, -100%); padding: 5px 7px; border: 2px solid #fff; border-radius: 7px; background: var(--marker-color); color: #fff; font-size: .72rem; font-weight: 800; line-height: 1; white-space: nowrap; box-shadow: 0 2px 7px #17203366; text-shadow: 0 1px 1px #0005; }
+.price-marker::after { content: ""; position: absolute; left: 50%; bottom: -7px; width: 10px; height: 10px; transform: translateX(-50%) rotate(45deg); background: var(--marker-color); border-right: 2px solid #fff; border-bottom: 2px solid #fff; }
+@media (max-width: 850px) { .shell { padding: 14px; } .dashboard { grid-template-columns: 1fr; } #map { min-height: 420px; } .price-marker { padding: 4px 5px; font-size: .66rem; } }
