@@ -15,6 +15,10 @@
     RTO: {name: '알뜰주유소', src: 'brand-logos/rto.jpg'},
     RTX: {name: '알뜰(EX)', src: 'brand-logos/rtx.jpg'}
   });
+  const brandNames = Object.freeze({
+    SKE: 'SK에너지', GSC: 'GS칼텍스', HDO: 'HD현대오일뱅크',
+    SOL: 'S-OIL', RTO: '알뜰주유소', RTX: '알뜰(EX)', ETC: '기타'
+  });
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
   fetch('data.json', {cache: 'no-store'}).then(response => {
@@ -43,10 +47,44 @@
       marker.bindPopup(`<strong>${escapeHtml(station.name)}</strong><br>${escapeHtml(station.address)}<br>${money(station.price)} · ${distance(station.distance_km)}<br>기준 ${escapeHtml(time(station.trade_date, station.trade_time))}`);
       markers.set(station.id, marker);
     });
+    const brandCodes = [...new Set(stations.map(station => station.brand_code || 'ETC'))];
+    const allBrands = new Set(brandCodes);
+    const brandOptions = document.querySelector('#brand-options');
+    const allCheckbox = document.querySelector('#brand-all');
+    const rows = document.querySelector('#station-rows');
+    const filterSummary = document.querySelector('#filter-summary');
+    brandOptions.innerHTML = brandCodes.map(code => `<label><input type="checkbox" value="${escapeHtml(code)}" checked> ${escapeHtml(brandNames[code] || code)}</label>`).join('');
+
+    function renderFiltered(selectedBrands) {
+      const filtered = stations.filter(station => selectedBrands.has(station.brand_code || 'ETC'));
+      markers.forEach((marker, id) => {
+        const station = stations.find(item => item.id === id);
+        if (station && selectedBrands.has(station.brand_code || 'ETC')) marker.addTo(map);
+        else map.removeLayer(marker);
+      });
+      rows.innerHTML = filtered.map((station, index) => `<tr data-id="${escapeHtml(station.id)}"><td>${index + 1}</td><td>${escapeHtml(station.name)}</td><td>${distance(station.distance_km)}</td><td class="price">${money(station.price)}</td><td>${escapeHtml(time(station.trade_date, station.trade_time))}</td></tr>`).join('');
+      rows.querySelectorAll('tr').forEach(row => row.addEventListener('click', () => { const marker = markers.get(row.dataset.id); if (marker) { map.setView(marker.getLatLng(), 15); marker.openPopup(); } }));
+      filterSummary.textContent = `${filtered.length}/${stations.length}개`;
+    }
+
+    function selectedBrands() {
+      return new Set([...brandOptions.querySelectorAll('input:checked')].map(input => input.value));
+    }
+
+    allCheckbox.addEventListener('change', () => {
+      brandOptions.querySelectorAll('input').forEach(input => { input.checked = allCheckbox.checked; });
+      renderFiltered(allCheckbox.checked ? allBrands : new Set());
+    });
+    brandOptions.addEventListener('change', event => {
+      if (!event.target.matches('input')) return;
+      const checked = brandOptions.querySelectorAll('input:checked');
+      if (!checked.length) { event.target.checked = true; return; }
+      allCheckbox.checked = checked.length === brandCodes.length;
+      renderFiltered(selectedBrands());
+    });
+    renderFiltered(allBrands);
     document.querySelector('#summary').textContent = `${data.fuel.name} · 의정부시 전체 범위 · ${stations.length}개 주유소`;
     document.querySelector('#updated').textContent = `조회 ${data.metadata.fetched_at || data.generated_at}`;
-    document.querySelector('#station-rows').innerHTML = stations.map(station => `<tr data-id="${escapeHtml(station.id)}"><td>${station.rank}</td><td>${escapeHtml(station.name)}</td><td>${distance(station.distance_km)}</td><td class="price">${money(station.price)}</td><td>${escapeHtml(time(station.trade_date, station.trade_time))}</td></tr>`).join('');
-    document.querySelectorAll('#station-rows tr').forEach(row => row.addEventListener('click', () => { const marker = markers.get(row.dataset.id); if (marker) { map.setView(marker.getLatLng(), 15); marker.openPopup(); } }));
     document.querySelector('#status').textContent = `데이터 생성 ${data.generated_at} · 출처 ${data.source}`;
   }).catch(error => { document.querySelector('#summary').textContent = '데이터를 표시할 수 없습니다.'; document.querySelector('#status').textContent = error.message; });
 })();

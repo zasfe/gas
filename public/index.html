@@ -18,6 +18,12 @@
       <div id="map" aria-label="주유소 지도"></div>
       <section class="panel">
         <div class="panel-heading"><h2>가격순 주유소</h2><span id="updated"></span></div>
+        <div class="brand-filter" aria-label="상표 필터">
+          <strong>상표</strong>
+          <label><input type="checkbox" id="brand-all" checked> 전체</label>
+          <div id="brand-options"></div>
+          <span id="filter-summary"></span>
+        </div>
         <div class="table-wrap"><table><thead><tr><th>순위</th><th>주유소</th><th>거리</th><th>가격</th><th>기준시각</th></tr></thead><tbody id="station-rows"></tbody></table></div>
       </section>
     </section>

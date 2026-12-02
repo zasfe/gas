@@ -8,6 +8,12 @@ h1, h2 { margin: 0; } header { margin-bottom: 18px; } header p:last-child { colo
 #map { min-height: 560px; border-radius: 16px; box-shadow: 0 8px 24px #17203318; }
 .panel { min-width: 0; padding: 16px; background: white; border-radius: 16px; box-shadow: 0 8px 24px #17203312; }
 .panel-heading { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 12px; } #updated, footer { color: #64748b; font-size: .82rem; }
+.brand-filter { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin: 0 0 12px; padding: 9px 10px; border: 1px solid #e8edf3; border-radius: 8px; background: #f8fafc; color: #475569; font-size: .78rem; }
+.brand-filter strong { color: #172033; }
+#brand-options { display: flex; flex-wrap: wrap; gap: 6px 10px; }
+.brand-filter label { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; white-space: nowrap; }
+.brand-filter input { accent-color: #2563eb; }
+#filter-summary { margin-left: auto; color: #2563eb; font-weight: 700; }
 .table-wrap { max-height: 520px; overflow: auto; } table { width: 100%; border-collapse: collapse; font-size: .9rem; } th, td { padding: 11px 8px; text-align: left; border-bottom: 1px solid #e8edf3; white-space: nowrap; } th { position: sticky; top: 0; background: white; color: #64748b; font-size: .78rem; }
 tbody tr { cursor: pointer; } tbody tr:hover { background: #eff6ff; } td.price { font-weight: 800; } footer { margin-top: 14px; }
 .price-marker-icon { background: transparent; border: 0; }
