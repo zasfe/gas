@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:00:27+09:00",
+  "generated_at": "2026-12-09T08:00:40+09:00",
   "source": "Opinet",
   "region": {
     "code": "0203",
@@ -27,10 +27,23 @@
       "longitude": 127.0589554,
       "brand_code": "SKE",
       "price": 1799,
-      "trade_date": "20261207",
-      "trade_time": "173450",
+      "trade_date": "20261208",
+      "trade_time": "233000",
       "distance_km": 0.25,
       "rank": 1
+    },
+    {
+      "id": "A0004529",
+      "name": "씨앤에스유통㈜ 장암IC주유소",
+      "address": "경기 의정부시 금신로 30 (신곡동)",
+      "latitude": 37.7240814,
+      "longitude": 127.0629914,
+      "brand_code": "SOL",
+      "price": 1805,
+      "trade_date": "20261208",
+      "trade_time": "180026",
+      "distance_km": 1.22,
+      "rank": 2
     },
     {
       "id": "A0004997",
@@ -43,7 +56,7 @@
       "trade_date": "20261207",
       "trade_time": "131135",
       "distance_km": 0.68,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "A0004551",
@@ -53,10 +66,10 @@
       "longitude": 127.0631693,
       "brand_code": "GSC",
       "price": 1807,
-      "trade_date": "20261207",
-      "trade_time": "141655",
+      "trade_date": "20261208",
+      "trade_time": "234742",
       "distance_km": 0.71,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "A0004799",
@@ -66,10 +79,10 @@
       "longitude": 127.0660061,
       "brand_code": "HDO",
       "price": 1807,
-      "trade_date": "20261207",
-      "trade_time": "180447",
+      "trade_date": "20261208",
+      "trade_time": "180026",
       "distance_km": 0.73,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "A0004264",
@@ -79,10 +92,23 @@
       "longitude": 127.0753426,
       "brand_code": "HDO",
       "price": 1807,
-      "trade_date": "20261208",
-      "trade_time": "000336",
+      "trade_date": "20261209",
+      "trade_time": "000338",
       "distance_km": 1.51,
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "id": "A0005046",
+      "name": "의정부 코스모스주유소",
+      "address": "경기 의정부시 평화로 593 (의정부동)",
+      "latitude": 37.7449978,
+      "longitude": 127.0457539,
+      "brand_code": "SOL",
+      "price": 1807,
+      "trade_date": "20261208",
+      "trade_time": "090250",
+      "distance_km": 1.62,
+      "rank": 7
     },
     {
       "id": "A0000573",
@@ -92,23 +118,36 @@
       "longitude": 127.0352963,
       "brand_code": "HDO",
       "price": 1807,
-      "trade_date": "20261207",
-      "trade_time": "000232",
+      "trade_date": "20261208",
+      "trade_time": "180044",
       "distance_km": 2.02,
-      "rank": 6
+      "rank": 8
     },
     {
-      "id": "A0004529",
-      "name": "씨앤에스유통㈜ 장암IC주유소",
-      "address": "경기 의정부시 금신로 30 (신곡동)",
-      "latitude": 37.7240814,
-      "longitude": 127.0629914,
-      "brand_code": "SOL",
-      "price": 1815,
-      "trade_date": "20261207",
-      "trade_time": "065855",
-      "distance_km": 1.22,
-      "rank": 7
+      "id": "A0000156",
+      "name": "KH에너지㈜직영 금오주유소",
+      "address": "경기 의정부시 호국로 1582 (금오동)",
+      "latitude": 37.754701,
+      "longitude": 127.0760275,
+      "brand_code": "SKE",
+      "price": 1807,
+      "trade_date": "20261208",
+      "trade_time": "091849",
+      "distance_km": 2.75,
+      "rank": 9
+    },
+    {
+      "id": "A0004315",
+      "name": "신화에너지 제일주유소",
+      "address": "경기 의정부시 호국로 1618 (금오동)",
+      "latitude": 37.7562416,
+      "longitude": 127.0794582,
+      "brand_code": "SKE",
+      "price": 1807,
+      "trade_date": "20261208",
+      "trade_time": "213328",
+      "distance_km": 3.06,
+      "rank": 10
     },
     {
       "id": "A0005045",
@@ -118,36 +157,10 @@
       "longitude": 127.0403558,
       "brand_code": "SKE",
       "price": 1817,
-      "trade_date": "20261207",
-      "trade_time": "214124",
+      "trade_date": "20261208",
+      "trade_time": "200613",
       "distance_km": 1.58,
-      "rank": 8
-    },
-    {
-      "id": "A0005046",
-      "name": "의정부 코스모스주유소",
-      "address": "경기 의정부시 평화로 593 (의정부동)",
-      "latitude": 37.7449978,
-      "longitude": 127.0457539,
-      "brand_code": "SOL",
-      "price": 1817,
-      "trade_date": "20261207",
-      "trade_time": "232925",
-      "distance_km": 1.62,
-      "rank": 9
-    },
-    {
-      "id": "A0000156",
-      "name": "KH에너지㈜직영 금오주유소",
-      "address": "경기 의정부시 호국로 1582 (금오동)",
-      "latitude": 37.754701,
-      "longitude": 127.0760275,
-      "brand_code": "SKE",
-      "price": 1817,
-      "trade_date": "20261204",
-      "trade_time": "092750",
-      "distance_km": 2.75,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "A0004232",
@@ -157,22 +170,9 @@
       "longitude": 127.0575679,
       "brand_code": "GSC",
       "price": 1817,
-      "trade_date": "20261208",
-      "trade_time": "005258",
+      "trade_date": "20261209",
+      "trade_time": "003747",
       "distance_km": 2.97,
-      "rank": 11
-    },
-    {
-      "id": "A0004315",
-      "name": "신화에너지 제일주유소",
-      "address": "경기 의정부시 호국로 1618 (금오동)",
-      "latitude": 37.7562416,
-      "longitude": 127.0794582,
-      "brand_code": "SKE",
-      "price": 1817,
-      "trade_date": "20261207",
-      "trade_time": "211620",
-      "distance_km": 3.06,
       "rank": 12
     },
     {
@@ -183,8 +183,8 @@
       "longitude": 127.0548367,
       "brand_code": "SKE",
       "price": 1817,
-      "trade_date": "20261203",
-      "trade_time": "094955",
+      "trade_date": "20261208",
+      "trade_time": "131409",
       "distance_km": 3.62,
       "rank": 13
     },
@@ -196,8 +196,8 @@
       "longitude": 127.0868381,
       "brand_code": "SOL",
       "price": 1817,
-      "trade_date": "20261208",
-      "trade_time": "004951",
+      "trade_date": "20261209",
+      "trade_time": "003719",
       "distance_km": 3.82,
       "rank": 14
     },
@@ -209,8 +209,8 @@
       "longitude": 127.1020273,
       "brand_code": "HDO",
       "price": 1817,
-      "trade_date": "20261207",
-      "trade_time": "215459",
+      "trade_date": "20261208",
+      "trade_time": "220108",
       "distance_km": 4.28,
       "rank": 15
     },
@@ -222,8 +222,8 @@
       "longitude": 127.0915591,
       "brand_code": "GSC",
       "price": 1817,
-      "trade_date": "20261207",
-      "trade_time": "232019",
+      "trade_date": "20261208",
+      "trade_time": "232018",
       "distance_km": 4.43,
       "rank": 16
     },
@@ -235,8 +235,8 @@
       "longitude": 127.0987979,
       "brand_code": "SOL",
       "price": 1817,
-      "trade_date": "20261201",
-      "trade_time": "182918",
+      "trade_date": "20261208",
+      "trade_time": "155626",
       "distance_km": 5.19,
       "rank": 17
     },
@@ -248,8 +248,8 @@
       "longitude": 127.1125497,
       "brand_code": "SKE",
       "price": 1817,
-      "trade_date": "20261207",
-      "trade_time": "232538",
+      "trade_date": "20261208",
+      "trade_time": "233457",
       "distance_km": 5.41,
       "rank": 18
     },
@@ -274,8 +274,8 @@
       "longitude": 127.0582941,
       "brand_code": "SOL",
       "price": 1823,
-      "trade_date": "20261207",
-      "trade_time": "181659",
+      "trade_date": "20261208",
+      "trade_time": "180901",
       "distance_km": 0.24,
       "rank": 20
     },
@@ -287,8 +287,8 @@
       "longitude": 127.0481055,
       "brand_code": "GSC",
       "price": 1828,
-      "trade_date": "20261207",
-      "trade_time": "230305",
+      "trade_date": "20261208",
+      "trade_time": "230407",
       "distance_km": 0.9,
       "rank": 21
     },
@@ -300,8 +300,8 @@
       "longitude": 127.0552834,
       "brand_code": "HDO",
       "price": 1841,
-      "trade_date": "20261207",
-      "trade_time": "234952",
+      "trade_date": "20261208",
+      "trade_time": "232354",
       "distance_km": 4.68,
       "rank": 22
     },
@@ -313,8 +313,8 @@
       "longitude": 127.0470537,
       "brand_code": "GSC",
       "price": 1845,
-      "trade_date": "20261207",
-      "trade_time": "223943",
+      "trade_date": "20261208",
+      "trade_time": "223556",
       "distance_km": 1.84,
       "rank": 23
     },
@@ -326,8 +326,8 @@
       "longitude": 127.1047761,
       "brand_code": "SKE",
       "price": 1845,
-      "trade_date": "20261207",
-      "trade_time": "234454",
+      "trade_date": "20261208",
+      "trade_time": "235258",
       "distance_km": 4.72,
       "rank": 24
     },
@@ -339,8 +339,8 @@
       "longitude": 127.0101543,
       "brand_code": "SOL",
       "price": 1846,
-      "trade_date": "20261207",
-      "trade_time": "223347",
+      "trade_date": "20261209",
+      "trade_time": "004540",
       "distance_km": 4.24,
       "rank": 25
     },
@@ -352,8 +352,8 @@
       "longitude": 127.1015917,
       "brand_code": "GSC",
       "price": 1854,
-      "trade_date": "20261207",
-      "trade_time": "234816",
+      "trade_date": "20261208",
+      "trade_time": "230614",
       "distance_km": 3.93,
       "rank": 26
     },
@@ -365,8 +365,8 @@
       "longitude": 127.1152162,
       "brand_code": "HDO",
       "price": 1857,
-      "trade_date": "20261208",
-      "trade_time": "001238",
+      "trade_date": "20261209",
+      "trade_time": "001422",
       "distance_km": 5.02,
       "rank": 27
     },
@@ -378,8 +378,8 @@
       "longitude": 127.0360687,
       "brand_code": "GSC",
       "price": 1858,
-      "trade_date": "20261207",
-      "trade_time": "210337",
+      "trade_date": "20261208",
+      "trade_time": "213447",
       "distance_km": 1.96,
       "rank": 28
     },
@@ -391,8 +391,8 @@
       "longitude": 127.0326236,
       "brand_code": "SKE",
       "price": 1858,
-      "trade_date": "20261207",
-      "trade_time": "235201",
+      "trade_date": "20261208",
+      "trade_time": "235950",
       "distance_km": 2.99,
       "rank": 29
     },
@@ -405,7 +405,7 @@
       "brand_code": "SKE",
       "price": 1860,
       "trade_date": "20261208",
-      "trade_time": "000229",
+      "trade_time": "120250",
       "distance_km": 5.49,
       "rank": 30
     },
@@ -430,8 +430,8 @@
       "longitude": 127.0850281,
       "brand_code": "GSC",
       "price": 1868,
-      "trade_date": "20261207",
-      "trade_time": "232850",
+      "trade_date": "20261208",
+      "trade_time": "221749",
       "distance_km": 2.39,
       "rank": 32
     },
@@ -443,8 +443,8 @@
       "longitude": 127.0858691,
       "brand_code": "HDO",
       "price": 1868,
-      "trade_date": "20261208",
-      "trade_time": "072504",
+      "trade_date": "20261209",
+      "trade_time": "072924",
       "distance_km": 2.5,
       "rank": 33
     },
@@ -456,8 +456,8 @@
       "longitude": 127.0258011,
       "brand_code": "HDO",
       "price": 1875,
-      "trade_date": "20261207",
-      "trade_time": "212224",
+      "trade_date": "20261208",
+      "trade_time": "212934",
       "distance_km": 3.03,
       "rank": 34
     },
@@ -469,8 +469,8 @@
       "longitude": 127.0544575,
       "brand_code": "SKE",
       "price": 1885,
-      "trade_date": "20261207",
-      "trade_time": "225932",
+      "trade_date": "20261208",
+      "trade_time": "231603",
       "distance_km": 3.97,
       "rank": 35
     }
@@ -490,6 +490,6 @@
     "failure_count": 0,
     "failures": [],
     "partial": false,
-    "fetched_at": "2026-12-08T08:00:27+09:00"
+    "fetched_at": "2026-12-09T08:00:40+09:00"
   }
 }
