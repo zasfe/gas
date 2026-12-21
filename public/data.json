@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:01:01+09:00",
+  "generated_at": "2026-12-22T08:00:17+09:00",
   "source": "Opinet",
   "region": {
     "code": "0203",
@@ -27,8 +27,8 @@
       "longitude": 127.0589554,
       "brand_code": "SKE",
       "price": 1783,
-      "trade_date": "20261220",
-      "trade_time": "232012",
+      "trade_date": "20261221",
+      "trade_time": "231640",
       "distance_km": 0.25,
       "rank": 1
     },
@@ -53,8 +53,8 @@
       "longitude": 127.0794582,
       "brand_code": "SKE",
       "price": 1784,
-      "trade_date": "20261220",
-      "trade_time": "213229",
+      "trade_date": "20261221",
+      "trade_time": "213710",
       "distance_km": 3.06,
       "rank": 3
     },
@@ -66,8 +66,8 @@
       "longitude": 127.0868381,
       "brand_code": "SOL",
       "price": 1784,
-      "trade_date": "20261221",
-      "trade_time": "005808",
+      "trade_date": "20261222",
+      "trade_time": "004839",
       "distance_km": 3.82,
       "rank": 4
     },
@@ -79,8 +79,8 @@
       "longitude": 127.1020273,
       "brand_code": "HDO",
       "price": 1784,
-      "trade_date": "20261220",
-      "trade_time": "215902",
+      "trade_date": "20261221",
+      "trade_time": "103833",
       "distance_km": 4.28,
       "rank": 5
     },
@@ -92,8 +92,8 @@
       "longitude": 127.0915591,
       "brand_code": "GSC",
       "price": 1784,
-      "trade_date": "20261220",
-      "trade_time": "232019",
+      "trade_date": "20261222",
+      "trade_time": "065314",
       "distance_km": 4.43,
       "rank": 6
     },
@@ -118,8 +118,8 @@
       "longitude": 127.1125497,
       "brand_code": "SKE",
       "price": 1784,
-      "trade_date": "20261220",
-      "trade_time": "221752",
+      "trade_date": "20261221",
+      "trade_time": "095929",
       "distance_km": 5.41,
       "rank": 8
     },
@@ -131,8 +131,8 @@
       "longitude": 127.0659557,
       "brand_code": "SKE",
       "price": 1785,
-      "trade_date": "20261214",
-      "trade_time": "123735",
+      "trade_date": "20261221",
+      "trade_time": "081225",
       "distance_km": 0.68,
       "rank": 9
     },
@@ -144,8 +144,8 @@
       "longitude": 127.0631693,
       "brand_code": "GSC",
       "price": 1785,
-      "trade_date": "20261220",
-      "trade_time": "224849",
+      "trade_date": "20261221",
+      "trade_time": "235204",
       "distance_km": 0.71,
       "rank": 10
     },
@@ -157,8 +157,8 @@
       "longitude": 127.0660061,
       "brand_code": "HDO",
       "price": 1785,
-      "trade_date": "20261220",
-      "trade_time": "180036",
+      "trade_date": "20261221",
+      "trade_time": "180138",
       "distance_km": 0.73,
       "rank": 11
     },
@@ -171,7 +171,7 @@
       "brand_code": "SOL",
       "price": 1785,
       "trade_date": "20261221",
-      "trade_time": "000033",
+      "trade_time": "180034",
       "distance_km": 1.22,
       "rank": 12
     },
@@ -183,8 +183,8 @@
       "longitude": 127.0753426,
       "brand_code": "HDO",
       "price": 1785,
-      "trade_date": "20261221",
-      "trade_time": "000420",
+      "trade_date": "20261222",
+      "trade_time": "001306",
       "distance_km": 1.51,
       "rank": 13
     },
@@ -196,8 +196,8 @@
       "longitude": 127.0403558,
       "brand_code": "SKE",
       "price": 1785,
-      "trade_date": "20261220",
-      "trade_time": "214943",
+      "trade_date": "20261221",
+      "trade_time": "213107",
       "distance_km": 1.58,
       "rank": 14
     },
@@ -209,8 +209,8 @@
       "longitude": 127.0457539,
       "brand_code": "SOL",
       "price": 1785,
-      "trade_date": "20261220",
-      "trade_time": "233151",
+      "trade_date": "20261221",
+      "trade_time": "232731",
       "distance_km": 1.62,
       "rank": 15
     },
@@ -222,8 +222,8 @@
       "longitude": 127.0470537,
       "brand_code": "GSC",
       "price": 1785,
-      "trade_date": "20261220",
-      "trade_time": "224359",
+      "trade_date": "20261221",
+      "trade_time": "225357",
       "distance_km": 1.84,
       "rank": 16
     },
@@ -235,8 +235,8 @@
       "longitude": 127.0352963,
       "brand_code": "HDO",
       "price": 1785,
-      "trade_date": "20261220",
-      "trade_time": "180252",
+      "trade_date": "20261221",
+      "trade_time": "180114",
       "distance_km": 2.02,
       "rank": 17
     },
@@ -248,8 +248,8 @@
       "longitude": 127.0575679,
       "brand_code": "GSC",
       "price": 1785,
-      "trade_date": "20261221",
-      "trade_time": "005953",
+      "trade_date": "20261222",
+      "trade_time": "003230",
       "distance_km": 2.97,
       "rank": 18
     },
@@ -261,8 +261,8 @@
       "longitude": 127.0548367,
       "brand_code": "SKE",
       "price": 1785,
-      "trade_date": "20261214",
-      "trade_time": "110516",
+      "trade_date": "20261221",
+      "trade_time": "093420",
       "distance_km": 3.62,
       "rank": 19
     },
@@ -273,9 +273,9 @@
       "latitude": 37.7132527,
       "longitude": 127.1047761,
       "brand_code": "SKE",
-      "price": 1789,
-      "trade_date": "20261220",
-      "trade_time": "234804",
+      "price": 1785,
+      "trade_date": "20261221",
+      "trade_time": "235503",
       "distance_km": 4.72,
       "rank": 20
     },
@@ -287,8 +287,8 @@
       "longitude": 127.1015917,
       "brand_code": "GSC",
       "price": 1794,
-      "trade_date": "20261220",
-      "trade_time": "235227",
+      "trade_date": "20261221",
+      "trade_time": "232355",
       "distance_km": 3.93,
       "rank": 21
     },
@@ -300,8 +300,8 @@
       "longitude": 127.0481055,
       "brand_code": "GSC",
       "price": 1795,
-      "trade_date": "20261220",
-      "trade_time": "225605",
+      "trade_date": "20261221",
+      "trade_time": "230004",
       "distance_km": 0.9,
       "rank": 22
     },
@@ -313,8 +313,8 @@
       "longitude": 127.1182625,
       "brand_code": "SKE",
       "price": 1795,
-      "trade_date": "20261221",
-      "trade_time": "001350",
+      "trade_date": "20261222",
+      "trade_time": "000628",
       "distance_km": 5.49,
       "rank": 23
     },
@@ -326,8 +326,8 @@
       "longitude": 127.0360687,
       "brand_code": "GSC",
       "price": 1798,
-      "trade_date": "20261220",
-      "trade_time": "204944",
+      "trade_date": "20261221",
+      "trade_time": "213235",
       "distance_km": 1.96,
       "rank": 24
     },
@@ -339,8 +339,8 @@
       "longitude": 127.0858691,
       "brand_code": "HDO",
       "price": 1798,
-      "trade_date": "20261219",
-      "trade_time": "105121",
+      "trade_date": "20261222",
+      "trade_time": "072512",
       "distance_km": 2.5,
       "rank": 25
     },
@@ -352,8 +352,8 @@
       "longitude": 127.0582941,
       "brand_code": "SOL",
       "price": 1799,
-      "trade_date": "20261220",
-      "trade_time": "180027",
+      "trade_date": "20261221",
+      "trade_time": "182115",
       "distance_km": 0.24,
       "rank": 26
     },
@@ -365,8 +365,8 @@
       "longitude": 127.0101543,
       "brand_code": "SOL",
       "price": 1799,
-      "trade_date": "20261220",
-      "trade_time": "235940",
+      "trade_date": "20261222",
+      "trade_time": "003718",
       "distance_km": 4.24,
       "rank": 27
     },
@@ -378,8 +378,8 @@
       "longitude": 127.1152162,
       "brand_code": "HDO",
       "price": 1805,
-      "trade_date": "20261221",
-      "trade_time": "000236",
+      "trade_date": "20261222",
+      "trade_time": "001418",
       "distance_km": 5.02,
       "rank": 28
     },
@@ -391,8 +391,8 @@
       "longitude": 127.0326236,
       "brand_code": "SKE",
       "price": 1817,
-      "trade_date": "20261220",
-      "trade_time": "235212",
+      "trade_date": "20261221",
+      "trade_time": "235650",
       "distance_km": 2.99,
       "rank": 29
     },
@@ -404,8 +404,8 @@
       "longitude": 127.0850281,
       "brand_code": "GSC",
       "price": 1818,
-      "trade_date": "20261220",
-      "trade_time": "230144",
+      "trade_date": "20261221",
+      "trade_time": "232204",
       "distance_km": 2.39,
       "rank": 30
     },
@@ -417,8 +417,8 @@
       "longitude": 127.0552834,
       "brand_code": "HDO",
       "price": 1821,
-      "trade_date": "20261220",
-      "trade_time": "235149",
+      "trade_date": "20261221",
+      "trade_time": "231947",
       "distance_km": 4.68,
       "rank": 31
     },
@@ -443,8 +443,8 @@
       "longitude": 127.0258011,
       "brand_code": "HDO",
       "price": 1827,
-      "trade_date": "20261220",
-      "trade_time": "204658",
+      "trade_date": "20261221",
+      "trade_time": "213938",
       "distance_km": 3.03,
       "rank": 33
     },
@@ -456,8 +456,8 @@
       "longitude": 127.0544575,
       "brand_code": "SKE",
       "price": 1835,
-      "trade_date": "20261220",
-      "trade_time": "234908",
+      "trade_date": "20261221",
+      "trade_time": "205235",
       "distance_km": 3.97,
       "rank": 34
     }
@@ -477,6 +477,6 @@
     "failure_count": 0,
     "failures": [],
     "partial": false,
-    "fetched_at": "2026-12-21T08:01:01+09:00"
+    "fetched_at": "2026-12-22T08:00:17+09:00"
   }
 }
