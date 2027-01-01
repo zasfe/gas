@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:00:27+09:00",
+  "generated_at": "2027-01-02T08:00:28+09:00",
   "source": "Opinet",
   "region": {
     "code": "0203",
@@ -20,6 +20,19 @@
   },
   "stations": [
     {
+      "id": "A0009972",
+      "name": "㈜신곡링크",
+      "address": "경기 의정부시 금신로 300",
+      "latitude": 37.7446425,
+      "longitude": 127.0642274,
+      "brand_code": "SOL",
+      "price": 1758,
+      "trade_date": "20270101",
+      "trade_time": "100916",
+      "distance_km": 1.26,
+      "rank": 1
+    },
+    {
       "id": "A0004356",
       "name": "미래주유소",
       "address": "경기 의정부시 동일로 492 (신곡동)",
@@ -27,10 +40,10 @@
       "longitude": 127.0589554,
       "brand_code": "SKE",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "231246",
+      "trade_date": "20270101",
+      "trade_time": "234230",
       "distance_km": 0.25,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "A0004997",
@@ -43,7 +56,7 @@
       "trade_date": "20261229",
       "trade_time": "102423",
       "distance_km": 0.68,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "A0004551",
@@ -53,10 +66,10 @@
       "longitude": 127.0631693,
       "brand_code": "GSC",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "235138",
+      "trade_date": "20270101",
+      "trade_time": "234239",
       "distance_km": 0.71,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "A0004799",
@@ -66,22 +79,9 @@
       "longitude": 127.0660061,
       "brand_code": "HDO",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "180123",
+      "trade_date": "20270101",
+      "trade_time": "180129",
       "distance_km": 0.73,
-      "rank": 4
-    },
-    {
-      "id": "A0009972",
-      "name": "㈜신곡링크",
-      "address": "경기 의정부시 금신로 300",
-      "latitude": 37.7446425,
-      "longitude": 127.0642274,
-      "brand_code": "SOL",
-      "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "130544",
-      "distance_km": 1.26,
       "rank": 5
     },
     {
@@ -92,8 +92,8 @@
       "longitude": 127.0753426,
       "brand_code": "HDO",
       "price": 1764,
-      "trade_date": "20270101",
-      "trade_time": "000424",
+      "trade_date": "20270102",
+      "trade_time": "000342",
       "distance_km": 1.51,
       "rank": 6
     },
@@ -105,8 +105,8 @@
       "longitude": 127.0403558,
       "brand_code": "SKE",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "212751",
+      "trade_date": "20270101",
+      "trade_time": "215118",
       "distance_km": 1.58,
       "rank": 7
     },
@@ -118,8 +118,8 @@
       "longitude": 127.0457539,
       "brand_code": "SOL",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "232814",
+      "trade_date": "20270101",
+      "trade_time": "233048",
       "distance_km": 1.62,
       "rank": 8
     },
@@ -131,8 +131,8 @@
       "longitude": 127.0352963,
       "brand_code": "HDO",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "180019",
+      "trade_date": "20270101",
+      "trade_time": "180044",
       "distance_km": 2.02,
       "rank": 9
     },
@@ -157,8 +157,8 @@
       "longitude": 127.0575679,
       "brand_code": "GSC",
       "price": 1764,
-      "trade_date": "20270101",
-      "trade_time": "005529",
+      "trade_date": "20270102",
+      "trade_time": "005558",
       "distance_km": 2.97,
       "rank": 11
     },
@@ -170,8 +170,8 @@
       "longitude": 127.0794582,
       "brand_code": "SKE",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "213646",
+      "trade_date": "20270101",
+      "trade_time": "215025",
       "distance_km": 3.06,
       "rank": 12
     },
@@ -196,8 +196,8 @@
       "longitude": 127.0868381,
       "brand_code": "SOL",
       "price": 1764,
-      "trade_date": "20270101",
-      "trade_time": "005935",
+      "trade_date": "20270102",
+      "trade_time": "005004",
       "distance_km": 3.82,
       "rank": 14
     },
@@ -209,8 +209,8 @@
       "longitude": 127.1020273,
       "brand_code": "HDO",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "220136",
+      "trade_date": "20270101",
+      "trade_time": "215137",
       "distance_km": 4.28,
       "rank": 15
     },
@@ -222,8 +222,8 @@
       "longitude": 127.0915591,
       "brand_code": "GSC",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "225737",
+      "trade_date": "20270101",
+      "trade_time": "224312",
       "distance_km": 4.43,
       "rank": 16
     },
@@ -248,10 +248,23 @@
       "longitude": 127.1125497,
       "brand_code": "SKE",
       "price": 1764,
-      "trade_date": "20261231",
-      "trade_time": "225734",
+      "trade_date": "20270101",
+      "trade_time": "223949",
       "distance_km": 5.41,
       "rank": 18
+    },
+    {
+      "id": "A0033553",
+      "name": "SK에너지㈜ 고산셀프주유소",
+      "address": "경기 의정부시 문충로 332",
+      "latitude": 37.748068,
+      "longitude": 127.1182625,
+      "brand_code": "SKE",
+      "price": 1764,
+      "trade_date": "20270102",
+      "trade_time": "000843",
+      "distance_km": 5.49,
+      "rank": 19
     },
     {
       "id": "A0004693",
@@ -264,7 +277,33 @@
       "trade_date": "20270101",
       "trade_time": "070101",
       "distance_km": 0.24,
-      "rank": 19
+      "rank": 20
+    },
+    {
+      "id": "A0009381",
+      "name": "지에스칼텍스㈜ 이마트의정부점",
+      "address": "경기 의정부시 민락로 214",
+      "latitude": 37.7430643,
+      "longitude": 127.1015917,
+      "brand_code": "GSC",
+      "price": 1774,
+      "trade_date": "20270102",
+      "trade_time": "010337",
+      "distance_km": 3.93,
+      "rank": 21
+    },
+    {
+      "id": "A0004920",
+      "name": "HD현대오일뱅크㈜직영 민락셀프주유소",
+      "address": "경기 의정부시 충의로 91 (용현동)",
+      "latitude": 37.7399212,
+      "longitude": 127.0858691,
+      "brand_code": "HDO",
+      "price": 1778,
+      "trade_date": "20270101",
+      "trade_time": "083039",
+      "distance_km": 2.5,
+      "rank": 22
     },
     {
       "id": "A0005039",
@@ -274,10 +313,10 @@
       "longitude": 127.1047761,
       "brand_code": "SKE",
       "price": 1779,
-      "trade_date": "20261231",
-      "trade_time": "235547",
+      "trade_date": "20270101",
+      "trade_time": "235721",
       "distance_km": 4.72,
-      "rank": 20
+      "rank": 23
     },
     {
       "id": "A0004963",
@@ -287,10 +326,10 @@
       "longitude": 127.0481055,
       "brand_code": "GSC",
       "price": 1785,
-      "trade_date": "20261231",
-      "trade_time": "224459",
+      "trade_date": "20270101",
+      "trade_time": "230134",
       "distance_km": 0.9,
-      "rank": 21
+      "rank": 24
     },
     {
       "id": "A0004529",
@@ -300,10 +339,10 @@
       "longitude": 127.0629914,
       "brand_code": "SOL",
       "price": 1785,
-      "trade_date": "20261231",
-      "trade_time": "180536",
+      "trade_date": "20270101",
+      "trade_time": "180113",
       "distance_km": 1.22,
-      "rank": 22
+      "rank": 25
     },
     {
       "id": "A0009767",
@@ -316,7 +355,20 @@
       "trade_date": "20261231",
       "trade_time": "180353",
       "distance_km": 1.84,
-      "rank": 23
+      "rank": 26
+    },
+    {
+      "id": "A0004834",
+      "name": "신사주유소",
+      "address": "경기 의정부시 호국로 937 (가능동)",
+      "latitude": 37.7372248,
+      "longitude": 127.0101543,
+      "brand_code": "SOL",
+      "price": 1786,
+      "trade_date": "20270102",
+      "trade_time": "003032",
+      "distance_km": 4.24,
+      "rank": 27
     },
     {
       "id": "A0004231",
@@ -326,10 +378,10 @@
       "longitude": 127.0360687,
       "brand_code": "GSC",
       "price": 1789,
-      "trade_date": "20261231",
-      "trade_time": "214753",
+      "trade_date": "20270101",
+      "trade_time": "213454",
       "distance_km": 1.96,
-      "rank": 24
+      "rank": 28
     },
     {
       "id": "A0033183",
@@ -339,10 +391,10 @@
       "longitude": 127.1152162,
       "brand_code": "HDO",
       "price": 1793,
-      "trade_date": "20270101",
-      "trade_time": "004922",
+      "trade_date": "20270102",
+      "trade_time": "002619",
       "distance_km": 5.02,
-      "rank": 25
+      "rank": 29
     },
     {
       "id": "A0004646",
@@ -352,49 +404,10 @@
       "longitude": 127.0258011,
       "brand_code": "HDO",
       "price": 1794,
-      "trade_date": "20261231",
-      "trade_time": "214932",
+      "trade_date": "20270101",
+      "trade_time": "202105",
       "distance_km": 3.03,
-      "rank": 26
-    },
-    {
-      "id": "A0009381",
-      "name": "지에스칼텍스㈜ 이마트의정부점",
-      "address": "경기 의정부시 민락로 214",
-      "latitude": 37.7430643,
-      "longitude": 127.1015917,
-      "brand_code": "GSC",
-      "price": 1794,
-      "trade_date": "20261231",
-      "trade_time": "234847",
-      "distance_km": 3.93,
-      "rank": 27
-    },
-    {
-      "id": "A0033553",
-      "name": "SK에너지㈜ 고산셀프주유소",
-      "address": "경기 의정부시 문충로 332",
-      "latitude": 37.748068,
-      "longitude": 127.1182625,
-      "brand_code": "SKE",
-      "price": 1795,
-      "trade_date": "20261231",
-      "trade_time": "233428",
-      "distance_km": 5.49,
-      "rank": 28
-    },
-    {
-      "id": "A0004920",
-      "name": "HD현대오일뱅크㈜직영 민락셀프주유소",
-      "address": "경기 의정부시 충의로 91 (용현동)",
-      "latitude": 37.7399212,
-      "longitude": 127.0858691,
-      "brand_code": "HDO",
-      "price": 1798,
-      "trade_date": "20261231",
-      "trade_time": "072913",
-      "distance_km": 2.5,
-      "rank": 29
+      "rank": 30
     },
     {
       "id": "A0010102",
@@ -405,9 +418,9 @@
       "brand_code": "SKE",
       "price": 1798,
       "trade_date": "20270101",
-      "trade_time": "000100",
+      "trade_time": "235829",
       "distance_km": 2.99,
-      "rank": 30
+      "rank": 31
     },
     {
       "id": "A0004969",
@@ -417,22 +430,9 @@
       "longitude": 127.0472966,
       "brand_code": "SOL",
       "price": 1798,
-      "trade_date": "20261225",
-      "trade_time": "091552",
-      "distance_km": 3.5,
-      "rank": 31
-    },
-    {
-      "id": "A0004834",
-      "name": "신사주유소",
-      "address": "경기 의정부시 호국로 937 (가능동)",
-      "latitude": 37.7372248,
-      "longitude": 127.0101543,
-      "brand_code": "SOL",
-      "price": 1799,
       "trade_date": "20270101",
-      "trade_time": "000553",
-      "distance_km": 4.24,
+      "trade_time": "193215",
+      "distance_km": 3.5,
       "rank": 32
     },
     {
@@ -443,8 +443,8 @@
       "longitude": 127.0850281,
       "brand_code": "GSC",
       "price": 1818,
-      "trade_date": "20261231",
-      "trade_time": "232026",
+      "trade_date": "20270101",
+      "trade_time": "231735",
       "distance_km": 2.39,
       "rank": 33
     },
@@ -456,8 +456,8 @@
       "longitude": 127.0552834,
       "brand_code": "HDO",
       "price": 1821,
-      "trade_date": "20261231",
-      "trade_time": "234723",
+      "trade_date": "20270101",
+      "trade_time": "235728",
       "distance_km": 4.68,
       "rank": 34
     },
@@ -470,7 +470,7 @@
       "brand_code": "SKE",
       "price": 1835,
       "trade_date": "20270101",
-      "trade_time": "001807",
+      "trade_time": "235418",
       "distance_km": 3.97,
       "rank": 35
     }
@@ -490,6 +490,6 @@
     "failure_count": 0,
     "failures": [],
     "partial": false,
-    "fetched_at": "2027-01-01T08:00:27+09:00"
+    "fetched_at": "2027-01-02T08:00:28+09:00"
   }
 }
